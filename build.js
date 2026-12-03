@@ -18,6 +18,9 @@ const products = readJSON('products.json');
 const posts = readJSON('posts.json').sort((a, b) => b.date.localeCompare(a.date));
 const faq = readJSON('faq.json');
 const YEAR = new Date().getFullYear();
+// Sub-path the site is served from, e.g. "/ecoalliedlithiumsolutions-website" on GitHub Pages
+// project sites. Empty when served from the domain root (custom domain, Cloudflare Pages).
+const BASE = (process.env.BASE_PATH || '').replace(/\/+$/, '');
 
 /* ---------- helpers ---------- */
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -33,6 +36,13 @@ const addrInline = `${addr.line1}, ${addr.line2}, ${addr.city} – ${addr.postal
 
 function write(rel, content) {
   const f = path.join(OUT, rel);
+  if (BASE && rel.endsWith('.html')) {
+    // prefix root-relative links (not protocol-relative //) with the base path
+    content = content
+      .replace(/\b(href|src|action|data-src)="\/(?!\/)/g, `$1="${BASE}/`)
+      .replace(/url\('\/(?!\/)/g, `url('${BASE}/`)
+      .replace(/"url":"\//g, `"url":"${BASE}/`);
+  }
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, content);
 }
@@ -96,6 +106,7 @@ const I = {
 };
 
 /* ---------- assets ---------- */
+fs.rmSync(OUT, { recursive: true, force: true });
 const cssV = hash(path.join(SRC, 'assets', 'style.css'));
 const jsV = hash(path.join(SRC, 'assets', 'main.js'));
 
@@ -675,6 +686,18 @@ const redirects = [
   '/wp-admin/* / 302', '/wp-login.php / 302',
 ].join('\n') + '\n';
 write('_redirects', redirects);
+
+// Hosts without _redirects support (GitHub Pages) get small HTML redirect pages for the exact old URLs.
+const stub = to => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="${abs(to)}">
+<meta http-equiv="refresh" content="0; url=${BASE}${to}"></head>
+<body><p>This page has moved to <a href="${to}">${abs(to)}</a>.</p></body></html>`;
+const stubs = { '/home/': '/', '/shop/': '/products/', '/cart/': '/products/', '/checkout/': '/contact/', '/my-account/': '/contact/', '/product/': '/products/' };
+products.forEach(p => p.oldSlugs.forEach(s => { stubs[`/product/${s}/`] = productUrl(p); }));
+for (const [from, to] of Object.entries(stubs)) {
+  const f = path.join(from, 'index.html');
+  if (!fs.existsSync(path.join(OUT, f))) write(f, stub(to));
+}
 write('_headers', `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

@@ -29,6 +29,14 @@ npm run build   # writes the site to dist/
 npm run dev     # build + preview at http://localhost:8080
 ```
 
+## GitHub Pages (current)
+
+Every push to `main` builds and deploys the site through `.github/workflows/pages.yml`.
+It's served at <https://sunilkks0507.github.io/ecoalliedlithiumsolutions-website/>. The build adds that sub-folder to all links via `BASE_PATH`.
+
+To use the real domain on GitHub Pages: **Settings → Pages → Custom domain** → `ecoalliedlithiumsolutions.com`, then add the DNS records GitHub shows. The workflow will then build without the sub-folder automatically.
+GitHub Pages ignores `_redirects`, so the build also writes small redirect pages for the old WordPress product, shop and cart URLs. Old `/wp-content/uploads/...` image links only redirect on Cloudflare or Netlify.
+
 ## Deploying (free) on Cloudflare Pages
 
 1. Sign in at <https://dash.cloudflare.com> → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
