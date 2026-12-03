@@ -1,0 +1,13 @@
+{
+  "name": "eals-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for Eco Allied Lithium Solutions (ecoalliedlithiumsolutions.com)",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

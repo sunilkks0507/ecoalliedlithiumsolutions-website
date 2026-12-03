@@ -1,0 +1,42 @@
+[
+  {
+    "group": "Orders & Delivery",
+    "items": [
+      { "q": "How do I place an order?", "a": "<p>Browse our <a href=\"/products/\">products</a>, then tap <strong>Enquire on WhatsApp</strong>, call us on <a href=\"tel:+917022326899\">+91 70223 26899</a>, or leave your number on the <a href=\"/contact/\">contact page</a>. We'll confirm the right model, price and delivery with you. We're only one call away.</p>" },
+      { "q": "How long does dispatch and delivery take?", "a": "<p>Orders are dispatched within 24 hours, followed by a delivery period of 3–5 business days depending on your location.</p>" },
+      { "q": "How will I know my order status?", "a": "<p>An email or WhatsApp message with a tracking number is sent within 24 hours of placing the order. For any questions about your order, reach us on WhatsApp or phone.</p>" },
+      { "q": "Which payment options do you accept?", "a": "<p>Cash on delivery (COD) is available, and all major cards are accepted. Prepaid orders get free shipping.</p>" },
+      { "q": "Do you accept returns or replacements for incorrect or defective items?", "a": "<p>Yes. 100% customer satisfaction is our priority. If you receive an incorrect or defective item, we accept a return or replacement within 7 days of the delivery date. Contact us on WhatsApp or phone to start the process.</p>" }
+    ]
+  },
+  {
+    "group": "Warranty & Service",
+    "items": [
+      { "q": "What is the warranty period?", "a": "<p>It depends on the model. Battery warranty ranges from 36 to 72 months and the UPS unit carries 24 months; see each product page for exact terms. Warranty details are also on the box and warranty card. Please register your warranty within 7 days of purchase.</p>" },
+      { "q": "I live far away. What if I need service or warranty support later?", "a": "<p>Contact our customer care via WhatsApp or phone and your issue will be looked into immediately. All-India service support is available, with no charge for parts or shipping under warranty.</p>" }
+    ]
+  },
+  {
+    "group": "Lithium-ion Technology",
+    "items": [
+      { "q": "What is a battery's life cycle?", "a": "<p>A battery's life cycle is the number of full charge and discharge cycles it can complete. Our lithium-ion batteries are rated for around 2,500 cycles, which typically means 10–15 years of life for a home UPS system.</p>" },
+      { "q": "What are the advantages of lithium-ion batteries in a UPS?", "a": "<p>Compared with lead-acid / VRLA batteries, lithium-ion offers:</p><ul><li>Higher power density and a smaller footprint</li><li>Much longer cycle life and service life</li><li>Lighter weight</li><li>Faster recharge time</li><li>Zero maintenance (no acid, no distilled water)</li><li>Longer warranties</li><li>Lower lifetime cost and better sustainability</li></ul><p>Lithium-ion systems also include a Battery Management System (BMS) that continuously monitors and protects the battery.</p>" },
+      { "q": "How long does it take to charge a lithium battery?", "a": "<p>Charging time varies by capacity. Most lithium batteries charge in 2–4 hours with a compatible charger, and a UPS charges lithium batteries noticeably faster than traditional VRLA batteries.</p>" },
+      { "q": "What's the difference between lithium-ion and lithium-iron-phosphate (LiFePO₄)?", "a": "<p>Standard Li-ion chemistries offer higher energy density, while LiFePO₄ is more thermally stable, has a longer cycle life and is safer for heavy-duty, everyday backup use.</p>" },
+      { "q": "Can lithium batteries be used for solar?", "a": "<p>Absolutely. Lithium batteries are ideal for solar energy storage thanks to their deep-discharge capability and high round-trip efficiency.</p>" },
+      { "q": "Can I replace my existing VRLA / lead-acid battery system with lithium-ion?", "a": "<p>Not always directly. The UPS or inverter must support lithium-ion charging profiles; some units need a control-board or firmware upgrade. Our team can evaluate your existing setup and recommend the right upgrade path. Local regulations may also apply. <a href=\"/contact/\">Contact us</a> and we'll guide you through it.</p>" },
+      { "q": "How do I choose the right size and capacity?", "a": "<p>Add up the wattage of the appliances you want to run during a power cut and choose a model whose watt capacity comfortably exceeds that load (we recommend ~20% headroom). How long you need backup for determines the battery capacity. Try the <a href=\"/products/#chooser\">product chooser</a>, or call us and our engineers will size it for you.</p>" },
+      { "q": "Are lithium-ion batteries sustainable?", "a": "<p>Yes. Life-cycle assessments estimate lithium-ion batteries have 45–80% less environmental impact than lead-acid, depending on chemistry and manufacturer. With recycling growing and cleaner chemistries in development, that advantage keeps increasing.</p>" }
+    ]
+  },
+  {
+    "group": "Safety, Storage & Installation",
+    "items": [
+      { "q": "Are lithium batteries safe?", "a": "<p>Yes. Lithium batteries are safe when used correctly with a proper Battery Management System (BMS). In home UPS use the battery isn't cycled heavily, and quality lithium systems are considered very safe. Most thermal-runaway incidents in the news involve very different applications.</p>" },
+      { "q": "Does a lithium-ion system come with a Battery Management System (BMS)?", "a": "<p>Yes. Every system has a BMS that controls charging and provides protection against overcharge, deep discharge, short circuit, over-current, reverse polarity and over-temperature, along with cell balancing.</p>" },
+      { "q": "What does the BMS monitor?", "a": "<p>The BMS tracks state of charge (SOC), state of health (SOH), voltage, current and cell temperatures, including minimum/maximum cell voltage and temperature, and cuts off safely if any value goes outside its limits to prevent thermal events.</p>" },
+      { "q": "How should I store a lithium battery?", "a": "<p>Store it in a cool, dry place away from direct sunlight and extreme temperatures, ideally between 15°C and 25°C.</p>" },
+      { "q": "What are the installation best practices?", "a": "<p>Follow all safety labels, connection directions and charge/discharge guidance. We offer free installation* by our service team, which is the safest way to set up your system.</p>" }
+    ]
+  }
+]

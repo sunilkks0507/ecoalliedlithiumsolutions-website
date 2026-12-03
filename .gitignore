@@ -1,0 +1,6 @@
+dist/
+node_modules/
+*.wpress
+*.sql
+.DS_Store
+Thumbs.db

@@ -1,0 +1,487 @@
+[
+  {
+    "slug": "bd500",
+    "model": "BD500",
+    "name": "Basukey BD500 Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "500 VA",
+    "price": 16500,
+    "mrp": 23100,
+    "watts": "400W",
+    "wattsNote": "Ideal for running Wi-Fi routers, CCTV cameras, LED TVs, laptops, mini printers, lighting, and other essential devices.",
+    "battery": "50Ah",
+    "voltage": "12.8V",
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "36 Months",
+    "warrantyUps": "24 Months",
+    "intro": "Ensure uninterrupted power anytime, anywhere with the BD500 Power Backup System. Designed for homes, small offices, shops, and essential electronic devices, this compact yet powerful unit delivers stable and reliable performance with advanced lithium battery technology.",
+    "why": [
+      "Long backup duration with high-quality lithium battery",
+      "Compact, lightweight, and portable design",
+      "Fast charging and high energy efficiency",
+      "Built with safety features: overcharge, over-discharge & short circuit protection",
+      "Perfect for power cuts and emergency usage"
+    ],
+    "idealFor": [
+      "Homes & Apartments",
+      "Offices & Small Businesses",
+      "CCTV & Security Systems",
+      "Medical Devices (non-critical)",
+      "Retail Shops",
+      "Travel & Outdoor Use"
+    ],
+    "images": [
+      "2025/10/Bd500.png",
+      "2025/10/BD500-4.png",
+      "2025/10/BD500-3.png",
+      "2025/10/BD500-2.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bd5oo"
+    ]
+  },
+  {
+    "slug": "bd1000",
+    "model": "BD1000",
+    "name": "Basukey BD1000 Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "1 kVA",
+    "price": 24000,
+    "mrp": 33600,
+    "watts": "1000W",
+    "wattsNote": "Supports multiple devices: PCs, routers, CCTV, LED TVs, POS machines, modems, printers, servers, and more.",
+    "battery": "100Ah",
+    "voltage": "25.6V (12.8V × 2)",
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "48 Months",
+    "warrantyUps": "24 Months",
+    "intro": "Power your essentials and heavy-duty devices with confidence using the BD1000 Power Backup System. Engineered for superior performance, this model delivers high wattage capacity, extended backup time, and exceptional durability with advanced lithium battery technology.",
+    "why": [
+      "High-capacity backup suitable for heavy electrical load",
+      "Long-life lithium batteries with fast charging support",
+      "Designed for maximum efficiency and low power loss",
+      "Built-in protection: overcharge, overload, short circuit & temperature control",
+      "Durable, compact, and maintenance-free design"
+    ],
+    "idealFor": [
+      "Homes & Apartments",
+      "Commercial Shops & Offices",
+      "Small Servers & Network Equipment",
+      "CCTV & Security Systems",
+      "Medical Equipment (non-critical)",
+      "Work-from-home setups",
+      "Retail billing systems & POS machines"
+    ],
+    "images": [
+      "2025/10/Bd1000.png",
+      "2025/10/7-1.png",
+      "2025/10/8-1.png",
+      "2025/10/9-1.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bd1000-1kva"
+    ]
+  },
+  {
+    "slug": "bk1250",
+    "model": "BK1250",
+    "name": "Basukey BK1250 Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "1.25 kVA",
+    "price": 28000,
+    "mrp": 39200,
+    "watts": "1000W",
+    "wattsNote": "Easily powers multiple heavy and essential devices, including computers, routers, CCTV systems, LED TVs, printers, POS billing machines, and more.",
+    "battery": "150Ah",
+    "voltage": "25.6V (12.8V × 2)",
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "60 Months (5 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "Experience superior power, extended backup, and unmatched durability with the BK1250 Power Backup System. Designed for heavy-load environments, this premium model is ideal for homes, offices, retail outlets, and mission-critical applications that require stable and long-lasting power.",
+    "why": [
+      "Extra-large battery capacity for maximum backup duration",
+      "Advanced lithium technology with fast charging",
+      "High energy efficiency and stable output",
+      "Built-in protections: overload, over-charging, overheating & short circuit safety",
+      "Maintenance-free, compact, and durable design",
+      "Ideal for long power cuts and heavy-load usage"
+    ],
+    "idealFor": [
+      "Homes & Apartments",
+      "Small & Medium Offices",
+      "Showrooms & Retail Stores",
+      "CCTV & Security Systems",
+      "Computer Workstations & WFH setups",
+      "POS Billing Machines",
+      "Small Server Rooms & Network Equipment",
+      "Medical Devices (non-critical)"
+    ],
+    "images": [
+      "2025/10/Bk1250.png",
+      "2025/10/31-1.png",
+      "2025/10/32-1.png",
+      "2025/10/33-1.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bk1250-1250va-1-25kva"
+    ]
+  },
+  {
+    "slug": "bg1250",
+    "model": "BG1250",
+    "name": "Basukey BG1250 Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "1.25 kVA",
+    "price": 28500,
+    "mrp": 41300,
+    "watts": "1000W",
+    "wattsNote": "Efficiently supports multiple high-consumption devices such as desktops, smart TVs, CCTV systems, routers, POS billing machines, printers and more.",
+    "battery": "150Ah",
+    "voltage": "25.6V (12.8V × 2)",
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "72 Months (6 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BG1250 delivers exceptional power, extended backup performance, and the longest battery warranty in its class. Built with advanced lithium technology, this model is designed for homes, offices, commercial spaces, and high-demand environments that require stable and long-lasting power support.",
+    "why": [
+      "Longest battery warranty for complete peace of mind",
+      "Advanced lithium technology for fast charging & high efficiency",
+      "Extra-long backup with 150Ah capacity",
+      "Intelligent safety features: overload, overcharge, short circuit & temperature protection",
+      "Compact, maintenance-free, and highly durable construction",
+      "Ideal for heavy-load environments and continuous usage"
+    ],
+    "idealFor": [
+      "Homes & Flats",
+      "Offices & Workstations",
+      "CCTV & Security Setups",
+      "Retail Shops & Showrooms",
+      "POS Billing & Small Server Rooms",
+      "Laptops, Computers & Networking Equipment",
+      "Medical Devices (non-critical)"
+    ],
+    "images": [
+      "2025/10/Bg1250.png",
+      "2025/10/BG1250-2.png",
+      "2025/10/BG1250-3.png",
+      "2025/10/BG1250-4.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bg1250-1-25kva"
+    ]
+  },
+  {
+    "slug": "bg1250plus",
+    "model": "BG1250Plus",
+    "name": "Basukey BG1250Plus Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "1.25 kVA",
+    "price": 37000,
+    "mrp": 51800,
+    "watts": "1000W",
+    "wattsNote": "Supports small to medium loads with uninterrupted power during outages and voltage fluctuations.",
+    "battery": null,
+    "voltage": null,
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": null,
+    "warrantyBattery": "60 Months (5 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The Basukey BG1250Plus 1.25 kVA is a premium inbuilt lithium UPS that delivers reliable, efficient backup for your home or office. It combines a 1000W output with an advanced battery management system, a built-in automatic voltage regulator (AVR) to protect your devices from fluctuations and surges, and an LCD display that shows system status and battery level in real time.",
+    "why": [
+      "1.25 kVA / 1000W output for small to medium loads",
+      "Built-in automatic voltage regulator (AVR) protects against surges",
+      "LCD display with real-time status and battery level",
+      "Advanced BMS for longer battery life",
+      "Compact, wall-mountable and maintenance-free"
+    ],
+    "idealFor": [
+      "Homes & Apartments",
+      "Shops & Small Offices",
+      "Work-from-home setups",
+      "CCTV & Networking Equipment"
+    ],
+    "images": [
+      "2025/10/30.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bg1250plus-1-25kva"
+    ]
+  },
+  {
+    "slug": "bd2000",
+    "model": "BD2000",
+    "name": "Basukey BD2000 Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "2 kVA",
+    "price": 47500,
+    "mrp": 66500,
+    "watts": "1600W",
+    "wattsNote": "Capable of powering multiple heavy-load devices simultaneously such as PCs, printers, LED TVs, routers, POS systems, CCTV setups, and more.",
+    "battery": "150Ah",
+    "voltage": "51.2V (12.8V × 4)",
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "48 Months (4 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BD2000 is engineered for high-performance power backup, delivering strong 1600W output for homes, offices, shops, and commercial applications. With a powerful 51.2V lithium battery system and 150Ah capacity, this model ensures long backup duration, superior efficiency, and exceptional reliability.",
+    "why": [
+      "High 1600W output for heavy-load environments",
+      "Extended backup with robust 150Ah lithium capacity",
+      "Faster charging and improved energy efficiency",
+      "Stable 51.2V system for better performance and reduced heat",
+      "Multi-layer protection: overload, short circuit, overcharge & temperature control",
+      "Durable, maintenance-free design for long-lasting use"
+    ],
+    "idealFor": [
+      "Homes & Apartments",
+      "Offices & Work-from-home setups",
+      "Retail Shops & Showrooms",
+      "CCTV & Security Control Rooms",
+      "Billing Counters & POS Machines",
+      "Computer Workstations",
+      "Small Server Rooms & Network Equipment",
+      "Educational Institutions & Clinics (non-critical devices)"
+    ],
+    "images": [
+      "2025/10/Bd2000-1.png",
+      "2025/10/14-1.png",
+      "2025/10/13-1.png",
+      "2025/10/12-1.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bd2000-2kva"
+    ]
+  },
+  {
+    "slug": "bg2000",
+    "model": "BG2000",
+    "name": "Basukey BG2000 Lithium UPS",
+    "type": "Inbuilt",
+    "rating": "2 kVA",
+    "price": 51000,
+    "mrp": 71400,
+    "watts": "1600W",
+    "wattsNote": "Efficiently powers multiple heavy-load devices including computers, CCTV systems, LED TVs, printers, routers, billing machines, and more.",
+    "battery": "200Ah (100Ah × 2)",
+    "voltage": "51.2V (12.8V × 4)",
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "72 Months (6 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BG2000 is a top-tier power backup solution designed for high-demand homes, offices, and commercial environments. Built with advanced 51.2V lithium technology and an ultra-high 200Ah battery capacity, this model ensures exceptional backup duration, stable output, and unmatched reliability — backed by a 6-year battery warranty.",
+    "why": [
+      "Premium 6-year battery warranty for total peace of mind",
+      "Massive 200Ah lithium capacity for extremely long backup times",
+      "Efficient 51.2V power delivery for high performance and reliability",
+      "Fast charging with energy-efficient output",
+      "Advanced safety: overload, short circuit, temperature control, and overcharge protection",
+      "Rugged, maintenance-free build suitable for continuous operation"
+    ],
+    "idealFor": [
+      "Homes & Apartments",
+      "Offices & Workstations",
+      "Showrooms & Retail Stores",
+      "CCTV & Security Surveillance Rooms",
+      "POS Billing Counters",
+      "Small Server Rooms & Networking Equipment",
+      "Educational Institutions & Clinics (non-critical devices)",
+      "Small commercial setups requiring long backup hours"
+    ],
+    "images": [
+      "2025/10/Bg2000.png",
+      "2025/10/22-1.png",
+      "2025/10/23-1.png",
+      "2025/10/24-1.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bg2000-2kva"
+    ]
+  },
+  {
+    "slug": "bk3000-blf4000-combo",
+    "model": "BK3000 & BLF4000",
+    "name": "Basukey BK3000 & BLF4000 Lithium UPS",
+    "type": "External",
+    "rating": "3 kVA",
+    "price": 91000,
+    "mrp": 127400,
+    "watts": "2400W",
+    "wattsNote": "Capable of running multiple heavy-load devices, high-end electronics, CCTV setups, Smart TVs, desktops, servers, POS systems, and more.",
+    "battery": "400Ah (100Ah × 4)",
+    "voltage": "51.2V (12.8V × 4)",
+    "energy": "3379Wh",
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "48 Months (4 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BK3000 & BLF4000 Series is engineered for customers who demand maximum power, extended backup duration, and industrial-grade performance. With a massive 400Ah lithium battery pack and a powerful 2400W output, this system is ideal for homes, offices, commercial establishments, and mission-critical applications requiring stable and long-lasting power support.",
+    "why": [
+      "Ultra-high 400Ah lithium capacity for exceptionally long backup",
+      "High-performance 2400W output suitable for heavy and continuous loads",
+      "Stable 51.2V system ensures reduced heat and maximum efficiency",
+      "Fast charging with intelligent power management",
+      "Multi-protection system: overload, overheating, overcharge & short circuit safety",
+      "Industrial-grade reliability with maintenance-free operation",
+      "Ideal for both residential and commercial environments"
+    ],
+    "idealFor": [
+      "Large Homes & Apartments",
+      "Offices & Work-from-Home Setups",
+      "Retail Shops & Showrooms",
+      "CCTV & Security Surveillance Rooms",
+      "POS Billing Systems",
+      "Computer Labs & Workstations",
+      "Small Server Rooms & Networking Centers",
+      "Clinics, Institutions & Small Commercial Units",
+      "Areas with long or frequent power cuts"
+    ],
+    "images": [
+      "2025/10/19.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bk3000-blf4000-combo-3kva"
+    ]
+  },
+  {
+    "slug": "bk5000-blf6000-combo",
+    "model": "BK5000 & BLF6000",
+    "name": "Basukey BK5000 & BLF6000 Lithium UPS",
+    "type": "External",
+    "rating": "5 kVA",
+    "price": 148000,
+    "mrp": 207200,
+    "watts": "4000W",
+    "wattsNote": "Capable of powering heavy-load electrical appliances, multiple computers, servers, CCTV systems, large LED TVs, POS systems, printers, routers, and more.",
+    "battery": "600Ah (100Ah × 6)",
+    "voltage": "76.8V (12.8V × 6)",
+    "energy": "5068Wh",
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "48 Months (4 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BK5000 & BLF6000 Series is a high-performance power backup solution built for maximum load handling, ultra-long backup duration, and industrial-grade reliability. With an enormous 600Ah lithium battery bank and a powerful 4000W output, this system is ideal for large homes, offices, commercial establishments, and high-demand environments that require uninterrupted power.",
+    "why": [
+      "Massive 600Ah lithium battery system for extremely long backup hours",
+      "Powerful 4000W output ideal for heavy and multiple simultaneous loads",
+      "Stable 76.8V power delivery reduces heat and improves efficiency",
+      "Intelligent BMS with safety protections: overload, short-circuit, temperature, and overcharge",
+      "Fast charging with enhanced performance and low energy loss",
+      "Maintenance-free, rugged build designed for commercial reliability",
+      "Suitable for large-scale power needs and continuous operations"
+    ],
+    "idealFor": [
+      "Large homes & premium apartments",
+      "Offices & corporate workspaces",
+      "CCTV surveillance rooms",
+      "Retail stores & showrooms",
+      "POS billing counters",
+      "Computer labs & workstations",
+      "Small-to-medium server rooms & data networking centers",
+      "Clinics, institutions, and commercial units",
+      "Locations with frequent long power cuts"
+    ],
+    "images": [
+      "2025/10/Basukey-Lithium-UPS-BK5000-BLF6000-Combo-5kva.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bk5000-blf6000-combo-5kva"
+    ]
+  },
+  {
+    "slug": "bk7500-blf6000-combo",
+    "model": "BK7500 & BLF6000",
+    "name": "Basukey BK7500 & BLF6000 Lithium UPS",
+    "type": "External",
+    "rating": "7.5 kVA",
+    "price": 160000,
+    "mrp": 224000,
+    "watts": "6000W",
+    "wattsNote": "Supports multiple heavy-duty appliances, high-power electronics, office equipment, CCTV systems, servers, and more.",
+    "battery": "600Ah (100Ah × 6)",
+    "voltage": null,
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "48 Months (4 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BK7500 & BLF6000 is a top-tier, ultra high-power backup system built for demanding residential, commercial, and industrial applications. With a robust 6000W output and a massive 600Ah lithium battery bank, it delivers extraordinary backup duration, unmatched stability, and exceptional long-term performance.",
+    "why": [
+      "Powerful 6000W output ideal for heavy-load applications",
+      "Massive 600Ah lithium battery bank for extremely long backup",
+      "Stable and reliable power delivery with high energy efficiency",
+      "Intelligent safety features: overload, short circuit, temperature, and overcharge protection",
+      "Fast charging and advanced power management system",
+      "Maintenance-free and designed for continuous high-performance operations",
+      "Suitable for both home and commercial power needs"
+    ],
+    "idealFor": [
+      "Large Homes & Luxury Apartments",
+      "Offices & Corporate Workspaces",
+      "CCTV Surveillance Centres",
+      "Retail Stores, Supermarkets & Showrooms",
+      "POS Billing Counters",
+      "Computer Labs & Multiple Workstation Setups",
+      "Server Rooms & Networking Centers",
+      "Clinics, Institutions & Small Industrial Units",
+      "Regions with frequent or long-duration power outages"
+    ],
+    "images": [
+      "2025/10/Basukey-Lithium-UPS-BK5000-BLF6000-Combo-5kva.png"
+    ],
+    "oldSlugs": [
+      "basukey-lithium-ups-bk7500-blf6000-combo-7-5kva"
+    ]
+  },
+  {
+    "slug": "bk10000-blf10000-combo",
+    "model": "BK10000 & BLF10000",
+    "name": "Basukey BK10000 & BLF10000 Lithium UPS",
+    "type": "External",
+    "rating": "10 kVA",
+    "price": null,
+    "mrp": null,
+    "watts": "8000W",
+    "wattsNote": "Capable of powering multiple heavy-load appliances and professional equipment at the same time.",
+    "battery": "800Ah (100Ah × 8)",
+    "voltage": null,
+    "energy": null,
+    "batteryType": "Advanced Lithium Battery",
+    "cycles": "2500 cycles",
+    "warrantyBattery": "48 Months (4 Years)",
+    "warrantyUps": "24 Months (2 Years)",
+    "intro": "The BK10000 & BLF10000 Series is engineered for customers who need extreme power, maximum backup duration, and industrial-grade reliability. With a massive 800Ah lithium battery bank and a powerful 8000W output, this model is perfect for large homes, offices, commercial establishments, institutions, and high-demand environments that require continuous, stable, and long-lasting power.",
+    "why": [
+      "Massive 8000W output for heavy commercial and professional-grade applications",
+      "Extra-large 800Ah lithium battery system for ultra-long backup time",
+      "High-efficiency power delivery with stable load handling",
+      "Intelligent BMS protection: overload, short circuit, temperature, and overcharge safety",
+      "Fast charging with optimized power management",
+      "Rugged, maintenance-free design suitable for industrial and commercial use",
+      "Best choice for areas with frequent long power failures or high power requirements"
+    ],
+    "idealFor": [
+      "Large Homes & Luxury Apartments",
+      "Corporate Offices & Workstations",
+      "CCTV & Security Control Rooms",
+      "Retail Stores, Supermarkets & Malls",
+      "POS Billing Counters",
+      "Computer Labs & Multi-Workstation Environments",
+      "Server Rooms, Data Centers & Networking Hubs",
+      "Hospitals & Clinics (non-critical devices)",
+      "Educational Institutions & Training Centers",
+      "Small Industrial Units"
+    ],
+    "images": [],
+    "oldSlugs": []
+  }
+]

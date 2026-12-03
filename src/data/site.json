@@ -1,0 +1,38 @@
+{
+  "name": "Eco Allied Lithium Solutions",
+  "shortName": "EALS",
+  "url": "https://ecoalliedlithiumsolutions.com",
+  "tagline": "Next-Gen Energy: Customized Lithium Power",
+  "description": "Lithium-ion UPS, inverter batteries and energy storage in Pune. Basukey inbuilt and external lithium UPS systems with free installation, COD and all-India service support.",
+  "phone": "+917022326899",
+  "phoneDisplay": "+91 70223 26899",
+  "whatsapp": "917022326899",
+  "email": "info@ecoalliedlithiumsolutions.com",
+  "emailAlt": "ecoalliedlithiumsolutions@gmail.com",
+  "address": {
+    "line1": "Shop No. 8, Sr. No. 108/3/1B, Near Akshara School",
+    "line2": "Shani Mandir Road, Wakad",
+    "city": "Pune",
+    "region": "Maharashtra",
+    "postalCode": "411057",
+    "country": "IN"
+  },
+  "mapQuery": "Shop No. 8, Shani Mandir Road, Near Akshara School, Wakad, Pune 411057",
+  "hours": [
+    { "days": "Tuesday – Sunday", "time": "11:00 am – 08:00 pm", "schema": "Tu,We,Th,Fr,Sa,Su 11:00-20:00" },
+    { "days": "Monday", "time": "11:00 am – 02:00 pm", "schema": "Mo 11:00-14:00" }
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/eco_allied2025/",
+    "youtube": "https://www.youtube.com/@EcoalliedLithiumsolutions"
+  },
+  "perks": [
+    "💰 COD available",
+    "🚚 Free shipping on prepaid orders",
+    "💳 All major cards accepted",
+    "🛠️ Free installation*",
+    "🎁 Attractive referral bonuses"
+  ],
+  "formEndpoint": "",
+  "formNote": "Set formEndpoint to a Web3Forms / Formspree URL to receive form submissions by email. While it is empty, the enquiry form opens WhatsApp with the message pre-filled."
+}
